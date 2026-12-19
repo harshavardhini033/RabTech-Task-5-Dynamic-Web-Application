@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manage administrator account and notification settings">
+  <title>Settings | Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div id="header-placeholder"></div>
+
+  <div class="page-layout">
+    <div id="sidebar-placeholder"></div>
+
+    <main id="main-content" class="main-content">
+      <section class="welcome-panel">
+        <p class="eyebrow">PREFERENCES</p>
+        <h1>Settings</h1>
+        <p>Manage your profile details and notification preferences.</p>
+      </section>
+
+      <section class="content-panel" aria-labelledby="profile-title">
+        <h2 id="profile-title">Profile Information</h2>
+        <form id="settingsForm">
+          <fieldset>
+            <legend>Personal Details</legend>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" name="fullName" autocomplete="name" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" inputmode="numeric" aria-describedby="phoneHelp" required>
+                <small id="phoneHelp">Enter a 10-digit phone number.</small>
+              </div>
+              <div class="form-group">
+                <label for="role">Account Role</label>
+                <select id="role" name="role" required>
+                  <option value="">Select a role</option>
+                  <option value="admin">Admin</option>
+                  <option value="editor">Editor</option>
+                  <option value="user">User</option>
+                </select>
+              </div>
+            </div>
+            <button class="button" type="submit">Save Profile</button>
+            <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+          </fieldset>
+        </form>
+      </section>
+
+      <section class="content-panel" aria-labelledby="notification-title">
+        <h2 id="notification-title">Notification Preferences</h2>
+        <form id="preferencesForm">
+          <fieldset>
+            <legend>Choose your notifications</legend>
+            <label class="checkbox-label">
+              <input type="checkbox" name="emailNotifications" checked>
+              Email notifications
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" name="productUpdates">
+              Product updates
+            </label>
+            <button class="button" type="submit">Save Preferences</button>
+            <p class="form-message" id="preferenceMessage" role="status" aria-live="polite"></p>
+          </fieldset>
+        </form>
+      </section>
+
+      <section class="content-panel" aria-labelledby="help-title">
+        <h2 id="help-title">Help &amp; Support</h2>
+        <p class="section-description">Open the help dialog for support information.</p>
+        <button class="button" type="button" id="openModal">View Help</button>
+      </section>
+
+      <dialog id="helpDialog" aria-labelledby="dialogTitle">
+        <div class="dialog-content">
+          <h2 id="dialogTitle">Help &amp; Support</h2>
+          <p>If you need help with your account, contact the administrator or support team.</p>
+          <button class="button" type="button" id="closeModal">Close</button>
+        </div>
+      </dialog>
+    </main>
+  </div>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="component-loader.js"></script>
+</body>
+</html>

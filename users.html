@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manage registered platform users">
+  <title>Users | Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div id="header-placeholder"></div>
+
+  <div class="page-layout">
+    <div id="sidebar-placeholder"></div>
+
+    <main id="main-content" class="main-content">
+      <section class="welcome-panel">
+        <p class="eyebrow">MANAGEMENT</p>
+        <h1>User Management</h1>
+        <p>View registered users and review their account information.</p>
+      </section>
+
+      <section class="content-panel" aria-labelledby="users-title">
+        <div class="section-heading">
+          <div>
+            <h2 id="users-title">All Users</h2>
+            <p class="section-description">A sample list of registered platform users.</p>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Registered user information</caption>
+            <thead>
+              <tr>
+                <th scope="col">User ID</th>
+                <th scope="col">Name</th>
+                <th scope="col">Email</th>
+                <th scope="col">Role</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>101</td><td>Arun Kumar</td><td>arun@example.com</td><td>Admin</td><td><span class="status-pill success">Active</span></td></tr>
+              <tr><td>102</td><td>Priya</td><td>priya@example.com</td><td>Editor</td><td><span class="status-pill success">Active</span></td></tr>
+              <tr><td>103</td><td>Rahul</td><td>rahul@example.com</td><td>User</td><td><span class="status-pill pending">Pending</span></td></tr>
+              <tr><td>104</td><td>Divya</td><td>divya@example.com</td><td>User</td><td><span class="status-pill success">Active</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="content-panel">
+        <h2>Users Summary</h2>
+        <p class="section-description">The table above is sample demonstration data for the dashboard interface.</p>
+      </section>
+    </main>
+  </div>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="component-loader.js"></script>
+</body>
+</html>

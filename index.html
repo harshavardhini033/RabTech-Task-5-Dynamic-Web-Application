@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admin dashboard overview and recent activity">
+  <title>Dashboard | Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div id="header-placeholder"></div>
+
+  <div class="page-layout">
+
+    <div id="sidebar-placeholder"></div>
+
+    <main id="main-content" class="main-content">
+
+      <section class="welcome-panel">
+        <p class="eyebrow">OVERVIEW</p>
+        <h1>Welcome to Dashboard</h1>
+        <p>Monitor platform activity and manage everything from one place.</p>\n        <p><a class="text-link" href="products.html">Explore the dynamic API product catalogue →</a></p>
+      </section>
+
+      <section aria-labelledby="overview-title">
+        <div class="section-heading">
+          <div>
+            <h2 id="overview-title">Platform Overview</h2>
+            <p class="section-description">A quick summary of your platform.</p>
+          </div>
+        </div>
+
+        <div class="dashboard-cards">
+          <article class="metric-card">
+            <h2 class="metric-label">Total Users</h2>
+            <p class="metric-value">1,250</p>
+            <p class="metric-note">Registered accounts</p>
+          </article>
+
+          <article class="metric-card">
+            <h2 class="metric-label">Active Users</h2>
+            <p class="metric-value">980</p>
+            <p class="metric-note">Currently active</p>
+          </article>
+
+          <article class="metric-card">
+            <h2 class="metric-label">Total Reports</h2>
+            <p class="metric-value">45</p>
+            <p class="metric-note">Reports received</p>
+          </article>
+
+          <article class="metric-card">
+            <h2 class="metric-label">Pending Requests</h2>
+            <p class="metric-value">12</p>
+            <p class="metric-note">Awaiting review</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-panel" aria-labelledby="activity-title">
+        <div class="section-heading">
+          <div>
+            <h2 id="activity-title">Recent Activity</h2>
+            <p class="section-description">Latest updates from the platform.</p>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Recent platform activities</caption>
+            <thead>
+              <tr>
+                <th scope="col">User</th>
+                <th scope="col">Activity</th>
+                <th scope="col">Date</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Arun</td>
+                <td>New registration</td>
+                <td>17 Dec 2026</td>
+                <td><span class="status-pill success">Completed</span></td>
+              </tr>
+              <tr>
+                <td>Priya</td>
+                <td>Profile updated</td>
+                <td>16 Dec 2026</td>
+                <td><span class="status-pill success">Completed</span></td>
+              </tr>
+              <tr>
+                <td>Rahul</td>
+                <td>Report submitted</td>
+                <td>15 Dec 2026</td>
+                <td><span class="status-pill pending">Pending</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="component-loader.js"></script>
+</body>
+</html>

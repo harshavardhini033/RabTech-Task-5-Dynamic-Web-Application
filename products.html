@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Live product catalogue powered by a REST API">
+  <title>API Products | RabTech Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div id="header-placeholder"></div>
+
+  <div class="page-layout">
+    <div id="sidebar-placeholder"></div>
+
+    <main id="main-content" class="main-content">
+      <section class="welcome-panel">
+        <p class="eyebrow">DYNAMIC REST API</p>
+        <h1>Product Catalogue</h1>
+        <p>Explore live products. Search, filter, sort and add products to your saved cart.</p>
+      </section>
+
+      <section class="content-panel" aria-labelledby="catalogue-title">
+        <div class="section-heading">
+          <div>
+            <h2 id="catalogue-title">Products</h2>
+            <p class="section-description">Product data is loaded from Fake Store API.</p>
+          </div>
+
+          <div class="cart-actions">
+            <p class="cart-count" aria-live="polite">
+              Cart: <strong id="cart-count">0</strong>
+            </p>
+            <a href="cart.html" class="button">View Cart</a>
+          </div>
+        </div>
+
+        <div class="product-controls">
+          <label class="sr-only" for="product-search">Search products</label>
+          <input id="product-search" type="search"
+            placeholder="Search products..." autocomplete="off">
+
+          <label class="sr-only" for="product-sort">Sort products</label>
+          <select id="product-sort">
+            <option value="default">Sort: Default</option>
+            <option value="low-high">Price: Low to high</option>
+            <option value="high-low">Price: High to low</option>
+            <option value="az">Name: A to Z</option>
+            <option value="za">Name: Z to A</option>
+          </select>
+        </div>
+
+        <div id="category-tabs" class="category-tabs"
+          aria-label="Filter products by category">
+          <button class="category-tab active" type="button"
+            data-category="all" aria-pressed="true">All</button>
+        </div>
+
+        <div id="loading-state" class="loading-grid" aria-label="Loading products">
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+        </div>
+
+        <div id="error-state" class="error-banner" role="alert" hidden>
+          <p>Products could not be loaded. Please check your internet connection and try again.</p>
+          <button id="retry-button" class="button" type="button">Try again</button>
+        </div>
+
+        <p id="empty-state" class="empty-state" hidden>
+          No products match your search.
+        </p>
+
+        <div id="product-grid" class="product-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="content-panel">
+        <h2>Task 5 Features</h2>
+        <p class="section-description">
+          Async/await API calls, live search, category filters, sorting,
+          localStorage cart, loading skeleton and error handling.
+        </p>
+      </section>
+    </main>
+  </div>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="component-loader.js"></script>
+  <script src="api.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
