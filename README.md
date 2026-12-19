@@ -117,7 +117,6 @@ RabTech_Task5/
 │   └── footer.html
 │
 ├── Responsive demo screenshots/
-│
 └── README.md
 
 How to Run the Project
